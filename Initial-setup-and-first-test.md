@@ -10,3 +10,11 @@ Under python, you now can execute the following code lines:
 import CKAN_API_Calls as CK_Calls
 import CKAN_API_Helper as CK_helper
 ```
+
+For testing, please execute the following line:
+
+```
+CK_helper.print_all_org_names(ckan_url, api_token)
+```
+
+If a list of organizations names has been printed to screen, then the code is working.
