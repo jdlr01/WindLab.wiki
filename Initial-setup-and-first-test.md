@@ -14,7 +14,7 @@ import CKAN_API_Helper as CK_helper
 For testing, please execute the following line:
 
 ```
-CK_helper.print_all_org_names(ckan_url, api_token)
+CK_helper.print_all_org_names(ckan_url = 'https://windlab.hlrs.de')
 ```
 
 If a list of organizations names has been printed to screen, then the code is working.
